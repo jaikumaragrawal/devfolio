@@ -1,4 +1,5 @@
 # Devfolio — Jai
+my name is jai
 
 A single-page, responsive personal portfolio built with semantic HTML, CSS custom properties,
 Flexbox, and CSS Grid.
